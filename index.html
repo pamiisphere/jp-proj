@@ -35,11 +35,9 @@
     min-height: 100vh;
   }
 
-  /* ========= PAGE SYSTEM ========= */
   .page { display: none; min-height: 100vh; }
   .page.active { display: flex; flex-direction: column; }
 
-  /* ========= NAVBAR ========= */
   .navbar {
     display: flex; align-items: center; justify-content: space-between;
     padding: 0 40px; height: 72px;
@@ -59,12 +57,8 @@
     font-size: 0.95rem; font-weight: 500; color: var(--text-mid);
     transition: all 0.2s; text-decoration: none;
   }
-  .nav-link:hover, .nav-link.active {
-    background: var(--teal); color: white;
-  }
-  .nav-profile {
-    display: flex; align-items: center; gap: 10px; cursor: pointer;
-  }
+  .nav-link:hover, .nav-link.active { background: var(--teal); color: white; }
+  .nav-profile { display: flex; align-items: center; gap: 10px; cursor: pointer; }
   .nav-avatar {
     width: 38px; height: 38px; border-radius: 50%;
     background: linear-gradient(135deg, var(--teal), var(--pink));
@@ -73,22 +67,11 @@
   }
   .nav-name { font-size: 0.9rem; font-weight: 600; color: var(--text-dark); }
 
-  /* ========= LOGIN PAGE ========= */
-  #page-login {
-    background: linear-gradient(135deg, #f0fbff 0%, #e8f8fa 50%, #ddf0f5 100%);
-    flex-direction: row;
-  }
-  .login-left {
-    flex: 1; display: flex; align-items: center; justify-content: center;
-    padding: 60px; position: relative; overflow: hidden;
-  }
-  .login-left-bg {
-    position: absolute; inset: 0;
-    background: radial-gradient(circle at 30% 50%, rgba(14,143,163,0.08) 0%, transparent 60%);
-  }
-  .login-illustration {
-    position: relative; z-index: 1; text-align: center;
-  }
+  /* LOGIN */
+  #page-login { background: linear-gradient(135deg, #f0fbff 0%, #e8f8fa 50%, #ddf0f5 100%); flex-direction: row; }
+  .login-left { flex: 1; display: flex; align-items: center; justify-content: center; padding: 60px; position: relative; overflow: hidden; }
+  .login-left-bg { position: absolute; inset: 0; background: radial-gradient(circle at 30% 50%, rgba(14,143,163,0.08) 0%, transparent 60%); }
+  .login-illustration { position: relative; z-index: 1; text-align: center; }
   .hiragana-cloud {
     display: inline-block; background: white; border-radius: 100px;
     padding: 8px 18px; font-family: 'Noto Sans JP', sans-serif;
@@ -97,10 +80,7 @@
     animation: float 3s ease-in-out infinite;
     position: absolute;
   }
-  @keyframes float {
-    0%, 100% { transform: translateY(0); }
-    50% { transform: translateY(-10px); }
-  }
+  @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
   .cloud-1 { top: 60px; left: 80px; animation-delay: 0s; }
   .cloud-2 { top: 40px; right: 100px; animation-delay: 0.5s; }
   .cloud-3 { top: 140px; left: 30px; animation-delay: 1s; font-size: 0.9rem; }
@@ -112,12 +92,10 @@
     width: 520px; min-height: 100vh;
     background: var(--teal);
     display: flex; flex-direction: column; align-items: center; justify-content: center;
-    padding: 60px 56px;
-    position: relative;
+    padding: 60px 56px; position: relative;
   }
   .login-right::before {
-    content: '';
-    position: absolute; top: 0; left: 0; right: 0; bottom: 0;
+    content: ''; position: absolute; top: 0; left: 0; right: 0; bottom: 0;
     background: radial-gradient(circle at 80% 20%, rgba(255,255,255,0.08) 0%, transparent 50%);
   }
   .login-header { text-align: left; width: 100%; margin-bottom: 40px; position: relative; z-index: 1; }
@@ -131,12 +109,10 @@
   .form-label { display: block; color: rgba(255,255,255,0.9); font-size: 0.9rem; font-weight: 600; margin-bottom: 8px; }
   .form-input {
     width: 100%; padding: 16px 20px;
-    background: rgba(255,255,255,0.18);
-    border: 1.5px solid rgba(255,255,255,0.3);
+    background: rgba(255,255,255,0.18); border: 1.5px solid rgba(255,255,255,0.3);
     border-radius: 14px; color: white; font-size: 1rem;
     font-family: 'Outfit', sans-serif; font-weight: 500;
-    outline: none; transition: all 0.25s;
-    backdrop-filter: blur(10px);
+    outline: none; transition: all 0.25s; backdrop-filter: blur(10px);
   }
   .form-input::placeholder { color: rgba(255,255,255,0.5); }
   .form-input:focus { border-color: rgba(255,255,255,0.8); background: rgba(255,255,255,0.25); }
@@ -147,45 +123,35 @@
   .form-forgot { color: rgba(255,255,255,0.8); font-size: 0.88rem; text-decoration: underline; cursor: pointer; }
   .form-forgot:hover { color: white; }
   .btn-login {
-    width: 100%; padding: 18px;
-    background: #0d1b2a; color: white;
-    border: none; border-radius: 14px;
-    font-size: 1.05rem; font-weight: 700;
-    font-family: 'Outfit', sans-serif;
-    cursor: pointer; transition: all 0.25s;
-    letter-spacing: 0.5px;
+    width: 100%; padding: 18px; background: #0d1b2a; color: white;
+    border: none; border-radius: 14px; font-size: 1.05rem; font-weight: 700;
+    font-family: 'Outfit', sans-serif; cursor: pointer; transition: all 0.25s; letter-spacing: 0.5px;
   }
   .btn-login:hover { background: #1a2f42; transform: translateY(-2px); box-shadow: 0 8px 24px rgba(0,0,0,0.3); }
 
-  /* ========= CHECKER PAGE ========= */
+  /* CHECKER — now scrollable */
   #page-checker {
     background: var(--teal);
-    position: relative; overflow: hidden;
-    align-items: center; justify-content: center;
+    position: relative;
+    overflow-y: auto;
+    overflow-x: hidden;
+    align-items: center;
+    justify-content: flex-start;
     min-height: 100vh;
   }
-  .checker-bg-shapes {
-    position: absolute; inset: 0; pointer-events: none;
-  }
-  .shape {
-    position: absolute; border-radius: 50%;
-    background: rgba(255,255,255,0.06);
-  }
+  .checker-bg-shapes { position: fixed; inset: 0; pointer-events: none; z-index: 0; }
+  .shape { position: absolute; border-radius: 50%; background: rgba(255,255,255,0.06); }
   .shape-1 { width: 300px; height: 300px; bottom: -80px; left: -60px; border-radius: 50%; background: rgba(255,255,255,0.05); }
   .shape-2 { width: 200px; height: 200px; top: 40px; right: -40px; border-radius: 30px; background: rgba(255,255,255,0.06); transform: rotate(30deg); }
   .shape-3 { width: 120px; height: 120px; bottom: 100px; right: 200px; background: rgba(255,255,255,0.04); }
   .checker-content {
-    text-align: center; z-index: 1; padding: 60px 40px;
+    text-align: center; z-index: 1;
+    padding: 80px 40px 80px;
     max-width: 900px; width: 100%;
+    margin: 0 auto;
   }
-  .checker-title {
-    font-size: 3.5rem; font-weight: 900; color: white;
-    line-height: 1.1; margin-bottom: 16px;
-  }
-  .checker-subtitle {
-    font-size: 1.5rem; font-weight: 400; color: rgba(255,255,255,0.85);
-    margin-bottom: 56px;
-  }
+  .checker-title { font-size: 3.5rem; font-weight: 900; color: white; line-height: 1.1; margin-bottom: 16px; }
+  .checker-subtitle { font-size: 1.5rem; font-weight: 400; color: rgba(255,255,255,0.85); margin-bottom: 56px; }
   .checker-buttons { display: flex; gap: 20px; justify-content: center; flex-wrap: wrap; }
   .btn-checker {
     display: flex; align-items: center; gap: 12px;
@@ -195,22 +161,16 @@
     font-size: 1rem; font-weight: 700; color: var(--text-dark);
     cursor: pointer; transition: all 0.3s;
     font-family: 'Outfit', sans-serif;
-    position: relative;
-    min-width: 220px;
+    position: relative; min-width: 220px;
   }
   .btn-checker:hover { transform: translateY(-3px); box-shadow: 0 12px 32px rgba(0,0,0,0.2); }
   .btn-checker .btn-icon {
     width: 40px; height: 40px; border-radius: 50%;
     background: var(--text-dark); color: white;
     display: flex; align-items: center; justify-content: center;
-    font-size: 1.1rem; flex-shrink: 0;
-    margin-left: auto;
+    font-size: 1.1rem; flex-shrink: 0; margin-left: auto;
   }
-  .btn-checker.outline {
-    background: transparent;
-    border: 2px solid rgba(255,255,255,0.6);
-    color: white;
-  }
+  .btn-checker.outline { background: transparent; border: 2px solid rgba(255,255,255,0.6); color: white; }
   .btn-checker.outline .btn-icon { background: var(--text-dark); }
   .level-dropdown {
     position: absolute; top: calc(100% + 12px); left: 0; right: 0;
@@ -233,36 +193,20 @@
     font-size: 0.75rem; font-weight: 800;
     display: flex; align-items: center; justify-content: center;
   }
-  .btn-select {
-    width: 100%; padding: 14px; margin: 8px 0 0;
-    background: var(--text-dark); color: white;
-    border: none; border-radius: 0 0 20px 20px;
-    font-size: 0.95rem; font-weight: 700;
-    font-family: 'Outfit', sans-serif;
-    cursor: pointer; transition: background 0.2s;
-  }
-  .btn-select:hover { background: #1a2f42; }
 
-  /* ========= HOME PAGE ========= */
+  /* HOME */
   #page-home { background: var(--bg-light); flex-direction: column; }
   #page-home .navbar { background: rgba(255,255,255,0.96); }
-  .home-hero {
-    background: var(--teal);
-    padding: 60px 60px 80px;
-    position: relative; overflow: hidden;
-  }
+  .home-hero { background: var(--teal); padding: 60px 60px 80px; position: relative; overflow: hidden; }
   .hero-shapes { position: absolute; inset: 0; pointer-events: none; }
   .home-hero-content { position: relative; z-index: 1; display: flex; align-items: center; justify-content: space-between; }
   .hero-text h1 { font-size: 3rem; font-weight: 900; color: white; margin-bottom: 12px; }
   .hero-text p { font-size: 1.15rem; color: rgba(255,255,255,0.8); max-width: 400px; margin-bottom: 32px; }
   .btn-continue {
-    display: inline-flex; align-items: center; gap: 12px;
-    padding: 16px 32px;
+    display: inline-flex; align-items: center; gap: 12px; padding: 16px 32px;
     background: rgba(255,255,255,0.15); border: 2px solid rgba(255,255,255,0.4);
-    border-radius: 100px; color: white;
-    font-size: 1rem; font-weight: 700; cursor: pointer;
-    transition: all 0.25s; font-family: 'Outfit', sans-serif;
-    backdrop-filter: blur(10px);
+    border-radius: 100px; color: white; font-size: 1rem; font-weight: 700; cursor: pointer;
+    transition: all 0.25s; font-family: 'Outfit', sans-serif; backdrop-filter: blur(10px);
   }
   .btn-continue:hover { background: rgba(255,255,255,0.25); transform: translateY(-2px); }
   .btn-continue .arrow { width: 36px; height: 36px; background: var(--text-dark); border-radius: 50%; display: flex; align-items: center; justify-content: center; }
@@ -284,124 +228,48 @@
   .action-card-icon { font-size: 2.5rem; margin-bottom: 16px; }
   .action-card h3 { font-size: 1.2rem; font-weight: 800; color: white; margin-bottom: 6px; }
   .action-card p { font-size: 0.85rem; color: rgba(255,255,255,0.8); }
-  .action-card-arrow {
-    position: absolute; bottom: 24px; right: 24px;
-    width: 36px; height: 36px; background: rgba(255,255,255,0.2);
-    border-radius: 50%; display: flex; align-items: center; justify-content: center;
-    font-size: 1.1rem;
-  }
+  .action-card-arrow { position: absolute; bottom: 24px; right: 24px; width: 36px; height: 36px; background: rgba(255,255,255,0.2); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.1rem; }
 
-  /* ========= QUIZ PAGE ========= */
-  #page-quiz {
-    background: var(--teal);
-    flex-direction: column;
-  }
+  /* QUIZ */
+  #page-quiz { background: var(--teal); flex-direction: column; }
   #page-quiz .navbar { background: rgba(255,255,255,0.96); }
-  .quiz-body {
-    flex: 1; display: flex; flex-direction: column; align-items: center;
-    justify-content: center; padding: 40px 20px 100px;
-  }
-  .quiz-card {
-    background: white; border-radius: 28px;
-    padding: 48px 40px; max-width: 620px; width: 100%;
-    box-shadow: 0 32px 80px rgba(0,0,0,0.2);
-    position: relative;
-  }
-  .quiz-icon-top {
-    width: 60px; height: 60px; border-radius: 50%;
-    background: var(--orange);
-    display: flex; align-items: center; justify-content: center;
-    font-size: 1.6rem;
-    position: absolute; top: -30px; left: 50%; transform: translateX(-50%);
-    box-shadow: 0 8px 24px rgba(255,140,66,0.4);
-  }
-  .quiz-type {
-    text-align: center; font-size: 0.85rem; font-weight: 800;
-    color: var(--text-mid); text-transform: uppercase; letter-spacing: 1.5px;
-    margin-bottom: 8px;
-  }
+  .quiz-body { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 40px 20px 100px; }
+  .quiz-card { background: white; border-radius: 28px; padding: 48px 40px; max-width: 620px; width: 100%; box-shadow: 0 32px 80px rgba(0,0,0,0.2); position: relative; }
+  .quiz-icon-top { width: 60px; height: 60px; border-radius: 50%; background: var(--orange); display: flex; align-items: center; justify-content: center; font-size: 1.6rem; position: absolute; top: -30px; left: 50%; transform: translateX(-50%); box-shadow: 0 8px 24px rgba(255,140,66,0.4); }
+  .quiz-type { text-align: center; font-size: 0.85rem; font-weight: 800; color: var(--text-mid); text-transform: uppercase; letter-spacing: 1.5px; margin-bottom: 8px; }
   .quiz-question { text-align: center; font-size: 1.3rem; font-weight: 600; color: var(--text-dark); margin-bottom: 20px; }
-  .quiz-char {
-    text-align: center; font-size: 5rem; font-weight: 900;
-    font-family: 'Noto Sans JP', sans-serif;
-    color: var(--text-dark); margin-bottom: 32px;
-    line-height: 1;
-  }
+  .quiz-char { text-align: center; font-size: 5rem; font-weight: 900; font-family: 'Noto Sans JP', sans-serif; color: var(--text-dark); margin-bottom: 32px; line-height: 1; }
   .quiz-options { display: flex; flex-direction: column; gap: 12px; }
-  .quiz-option {
-    padding: 16px 22px; border-radius: 14px;
-    cursor: pointer; transition: all 0.2s;
-    font-size: 1rem; font-weight: 600; color: var(--text-dark);
-    border: 2px solid transparent;
-    display: flex; align-items: center; gap: 12px;
-  }
+  .quiz-option { padding: 16px 22px; border-radius: 14px; cursor: pointer; transition: all 0.2s; font-size: 1rem; font-weight: 600; color: var(--text-dark); border: 2px solid transparent; display: flex; align-items: center; gap: 12px; }
   .quiz-option.default { background: #eaf8fb; }
   .quiz-option.selected { background: #c8eef5; border-color: var(--teal); }
   .quiz-option.correct { background: #d4f5ec; border-color: #2ec4a9; color: #1a8a70; }
   .quiz-option.incorrect { background: #fde8e8; border-color: #e84040; color: #c02020; }
   .quiz-option:hover:not(.correct):not(.incorrect) { background: #d0f0f5; border-color: var(--teal-light); }
-  .option-letter {
-    width: 28px; height: 28px; border-radius: 8px;
-    background: rgba(14,143,163,0.12); color: var(--teal-dark);
-    display: flex; align-items: center; justify-content: center;
-    font-size: 0.8rem; font-weight: 800; flex-shrink: 0;
-  }
-  .quiz-footer {
-    position: fixed; bottom: 0; left: 0; right: 0;
-    background: rgba(255,255,255,0.95); backdrop-filter: blur(20px);
-    padding: 20px 60px;
-    display: flex; align-items: center; justify-content: space-between;
-    border-top: 1px solid rgba(0,0,0,0.08);
-  }
-  .btn-nav {
-    display: flex; align-items: center; gap: 12px;
-    padding: 14px 28px; border-radius: 100px;
-    border: none; cursor: pointer; font-family: 'Outfit', sans-serif;
-    font-size: 1rem; font-weight: 700; transition: all 0.2s;
-  }
+  .option-letter { width: 28px; height: 28px; border-radius: 8px; background: rgba(14,143,163,0.12); color: var(--teal-dark); display: flex; align-items: center; justify-content: center; font-size: 0.8rem; font-weight: 800; flex-shrink: 0; }
+  .quiz-footer { position: fixed; bottom: 0; left: 0; right: 0; background: rgba(255,255,255,0.95); backdrop-filter: blur(20px); padding: 20px 60px; display: flex; align-items: center; justify-content: space-between; border-top: 1px solid rgba(0,0,0,0.08); }
+  .btn-nav { display: flex; align-items: center; gap: 12px; padding: 14px 28px; border-radius: 100px; border: none; cursor: pointer; font-family: 'Outfit', sans-serif; font-size: 1rem; font-weight: 700; transition: all 0.2s; }
   .btn-nav.back { background: var(--text-dark); color: white; }
   .btn-nav.next { background: var(--teal); color: white; }
   .btn-nav:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(0,0,0,0.15); }
-  .btn-nav .nav-arrow {
-    width: 36px; height: 36px; background: rgba(255,255,255,0.2);
-    border-radius: 50%; display: flex; align-items: center; justify-content: center;
-  }
+  .btn-nav .nav-arrow { width: 36px; height: 36px; background: rgba(255,255,255,0.2); border-radius: 50%; display: flex; align-items: center; justify-content: center; }
   .quiz-progress { text-align: center; flex: 1; }
   .quiz-progress-text { font-size: 0.85rem; font-weight: 700; color: var(--text-mid); margin-bottom: 8px; }
-  .progress-bar-track {
-    width: 240px; height: 8px; background: #e0e0e0;
-    border-radius: 100px; margin: 0 auto; overflow: hidden;
-  }
-  .progress-bar-fill {
-    height: 100%; border-radius: 100px;
-    background: linear-gradient(90deg, var(--yellow), var(--orange));
-    transition: width 0.5s ease;
-  }
+  .progress-bar-track { width: 240px; height: 8px; background: #e0e0e0; border-radius: 100px; margin: 0 auto; overflow: hidden; }
+  .progress-bar-fill { height: 100%; border-radius: 100px; background: linear-gradient(90deg, var(--yellow), var(--orange)); transition: width 0.5s ease; }
 
-  /* ========= RATING PAGE ========= */
+  /* RATING */
   #page-rating { background: white; flex-direction: column; }
-  .rating-hero {
-    background: var(--teal);
-    padding: 60px; position: relative; overflow: hidden;
-  }
+  .rating-hero { background: var(--teal); padding: 60px; position: relative; overflow: hidden; }
   .rating-hero-content { position: relative; z-index: 1; }
   .rating-hero h2 { font-size: 1.5rem; font-weight: 700; color: rgba(255,255,255,0.85); margin-bottom: 8px; }
-  .rating-level {
-    font-size: 5rem; font-weight: 900; color: white;
-    line-height: 1; margin-bottom: 24px;
-    display: flex; align-items: flex-end; gap: 8px;
-  }
+  .rating-level { font-size: 5rem; font-weight: 900; color: white; line-height: 1; margin-bottom: 24px; display: flex; align-items: flex-end; gap: 8px; }
   .rating-level span { font-size: 2.5rem; color: rgba(255,255,255,0.6); }
   .rating-suggestions { margin-top: 20px; }
   .rating-suggestions h3 { font-size: 1rem; font-weight: 600; color: rgba(255,255,255,0.8); margin-bottom: 10px; }
   .suggestion-item { display: flex; align-items: center; gap: 10px; color: rgba(255,255,255,0.9); font-size: 0.95rem; margin-bottom: 8px; }
   .suggestion-dot { width: 8px; height: 8px; border-radius: 50%; background: rgba(255,255,255,0.6); flex-shrink: 0; }
-  .rating-char-bg {
-    position: absolute; right: 60px; top: 50%; transform: translateY(-50%);
-    font-size: 14rem; font-family: 'Noto Sans JP', sans-serif;
-    color: rgba(255,255,255,0.1); line-height: 1; pointer-events: none;
-    font-weight: 700;
-  }
+  .rating-char-bg { position: absolute; right: 60px; top: 50%; transform: translateY(-50%); font-size: 14rem; font-family: 'Noto Sans JP', sans-serif; color: rgba(255,255,255,0.1); line-height: 1; pointer-events: none; font-weight: 700; }
   .rating-keep { font-size: 1rem; font-weight: 700; color: white; margin-top: 16px; }
   .rating-body { padding: 60px; display: flex; align-items: flex-start; gap: 60px; }
   .rating-circles { display: flex; gap: 40px; }
@@ -413,62 +281,145 @@
   .donut-fill.incorrect { stroke: var(--red); }
   .donut-fill.correct { stroke: var(--green); }
   .donut-fill.progress { stroke: #4caf50; }
-  .donut-label {
-    position: absolute; inset: 0;
-    display: flex; align-items: center; justify-content: center;
-    font-size: 2.2rem; font-weight: 900; color: var(--text-dark);
-  }
+  .donut-label { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-size: 2.2rem; font-weight: 900; color: var(--text-dark); }
   .circle-stat p { margin-top: 12px; font-size: 0.85rem; font-weight: 700; color: var(--text-mid); display: flex; align-items: center; gap: 6px; }
   .legend-dot { width: 12px; height: 12px; border-radius: 50%; }
   .rating-actions { display: flex; flex-direction: column; gap: 12px; margin-left: auto; }
-  .btn-action {
-    display: flex; align-items: center; gap: 12px;
-    padding: 14px 24px; border-radius: 14px;
-    border: none; cursor: pointer; font-family: 'Outfit', sans-serif;
-    font-size: 0.95rem; font-weight: 700; transition: all 0.2s;
-    background: #e8e8e8; color: var(--text-dark);
-    min-width: 160px;
-  }
+  .btn-action { display: flex; align-items: center; gap: 12px; padding: 14px 24px; border-radius: 14px; border: none; cursor: pointer; font-family: 'Outfit', sans-serif; font-size: 0.95rem; font-weight: 700; transition: all 0.2s; background: #e8e8e8; color: var(--text-dark); min-width: 160px; }
   .btn-action:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(0,0,0,0.12); background: #d8d8d8; }
   .btn-action .action-icon { font-size: 1.2rem; }
 
-  /* ========= FLASHCARD PAGE ========= */
+  /* FLASHCARD */
   #page-flashcard { background: var(--bg-light); flex-direction: column; }
   #page-flashcard .navbar { background: rgba(255,255,255,0.96); }
-  .flashcard-body { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 60px 20px; }
-  .flashcard-scene { perspective: 1000px; width: 420px; height: 260px; cursor: pointer; margin-bottom: 40px; }
-  .flashcard-inner {
-    position: relative; width: 100%; height: 100%;
-    transform-style: preserve-3d; transition: transform 0.6s cubic-bezier(0.23, 1, 0.32, 1);
+  .flashcard-body { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 40px 20px 48px; }
+
+  /* ── mode toggle ── */
+  .fc-mode-toggle {
+    display: flex; gap: 0; margin-bottom: 28px;
+    background: #e2edf0; border-radius: 100px; padding: 4px;
   }
+  .fc-mode-btn {
+    padding: 8px 24px; border-radius: 100px; border: none;
+    font-family: 'Outfit', sans-serif; font-size: 0.88rem; font-weight: 700;
+    cursor: pointer; transition: all 0.2s; color: var(--text-mid); background: transparent;
+  }
+  .fc-mode-btn.active { background: white; color: var(--teal-dark); box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+
+  /* ── SIMPLE card ── */
+  .flashcard-scene { perspective: 1000px; width: 420px; height: 260px; cursor: pointer; margin-bottom: 32px; }
+  .flashcard-inner { position: relative; width: 100%; height: 100%; transform-style: preserve-3d; transition: transform 0.6s cubic-bezier(0.23, 1, 0.32, 1); }
   .flashcard-inner.flipped { transform: rotateY(180deg); }
-  .flashcard-face {
-    position: absolute; inset: 0; border-radius: 24px;
-    display: flex; flex-direction: column; align-items: center; justify-content: center;
-    backface-visibility: hidden;
-    box-shadow: 0 20px 60px rgba(0,0,0,0.12);
-  }
+  .flashcard-face { position: absolute; inset: 0; border-radius: 24px; display: flex; flex-direction: column; align-items: center; justify-content: center; backface-visibility: hidden; box-shadow: 0 20px 60px rgba(0,0,0,0.12); }
   .flashcard-front { background: linear-gradient(135deg, var(--teal), var(--teal-light)); }
   .flashcard-back { background: white; transform: rotateY(180deg); }
-  .flashcard-char {
-    font-size: 6rem; font-family: 'Noto Sans JP', sans-serif;
-    font-weight: 700; color: white; line-height: 1;
-  }
+  .flashcard-char { font-size: 6rem; font-family: 'Noto Sans JP', sans-serif; font-weight: 700; color: white; line-height: 1; }
   .flashcard-hint { font-size: 0.85rem; color: rgba(255,255,255,0.7); margin-top: 16px; font-weight: 500; }
   .flashcard-romaji { font-size: 3rem; font-weight: 800; color: var(--teal-dark); }
   .flashcard-meaning { font-size: 1rem; color: var(--text-mid); margin-top: 8px; }
-  .flashcard-controls { display: flex; gap: 16px; align-items: center; }
-  .btn-flash {
-    width: 56px; height: 56px; border-radius: 50%;
-    border: none; cursor: pointer; display: flex; align-items: center; justify-content: center;
-    font-size: 1.4rem; transition: all 0.2s;
-  }
-  .btn-flash.prev { background: #e8e8e8; color: var(--text-dark); }
-  .btn-flash.next { background: var(--teal); color: white; }
-  .btn-flash:hover { transform: scale(1.1); box-shadow: 0 6px 20px rgba(0,0,0,0.15); }
-  .flashcard-counter { font-size: 0.9rem; font-weight: 700; color: var(--text-mid); padding: 0 8px; }
 
-  /* ========= ARCHIVE PAGE ========= */
+  /* ── DAILY vocab card ── */
+  .daily-scene {
+    perspective: 1200px; width: min(680px, 94vw);
+    cursor: pointer; margin-bottom: 28px;
+  }
+  .daily-scene-inner {
+    position: relative; transform-style: preserve-3d;
+    transition: transform 0.65s cubic-bezier(0.23, 1, 0.32, 1);
+  }
+  .daily-scene-inner.flipped { transform: rotateY(180deg); }
+  .daily-face {
+    border-radius: 24px; backface-visibility: hidden;
+    box-shadow: 0 24px 70px rgba(0,0,0,0.16);
+    overflow: hidden;
+  }
+  .daily-back-face {
+    position: absolute; top: 0; left: 0; right: 0;
+    transform: rotateY(180deg);
+  }
+
+  /* FRONT */
+  .daily-front {
+    background: #1a1a2e;
+    padding: 36px 40px 32px;
+    display: flex; flex-direction: column; align-items: flex-start;
+    min-height: 220px; justify-content: center;
+  }
+  .daily-front-sentence {
+    font-family: 'Noto Sans JP', sans-serif;
+    font-size: 1.9rem; font-weight: 600;
+    color: rgba(255,255,255,0.9);
+    line-height: 1.6; word-break: break-all;
+  }
+  .daily-front-sentence .hl {
+    color: #f5c518; font-weight: 700;
+  }
+  .daily-front-tap {
+    margin-top: 20px; font-size: 0.82rem; color: rgba(255,255,255,0.35);
+    font-weight: 500; letter-spacing: 0.5px;
+  }
+
+  /* BACK */
+  .daily-back {
+    background: #1a1a2e;
+    display: flex; flex-direction: column;
+  }
+  .daily-back-header {
+    background: #111127; padding: 24px 32px 20px;
+    display: flex; align-items: flex-start; gap: 24px;
+  }
+  .daily-kanji-block { display: flex; flex-direction: column; gap: 4px; }
+  .daily-furigana {
+    font-family: 'Noto Sans JP', sans-serif;
+    font-size: 0.85rem; color: rgba(255,255,255,0.6);
+    font-weight: 400; letter-spacing: 2px;
+  }
+  .daily-kanji {
+    font-family: 'Noto Sans JP', sans-serif;
+    font-size: 3rem; font-weight: 700; color: white; line-height: 1;
+  }
+  .daily-katakana {
+    font-family: 'Noto Sans JP', sans-serif;
+    font-size: 0.95rem; color: rgba(255,255,255,0.5);
+    margin-top: 4px; font-weight: 400;
+  }
+  .daily-back-body { padding: 20px 32px 28px; }
+  .daily-definitions { margin-bottom: 20px; }
+  .daily-def {
+    font-size: 0.88rem; color: rgba(255,255,255,0.75);
+    line-height: 1.6; margin-bottom: 6px;
+  }
+  .daily-def .pos {
+    font-style: italic; color: rgba(255,255,255,0.4); font-size: 0.82rem;
+  }
+  .daily-def .def-text { color: rgba(255,255,255,0.85); }
+  .daily-def .def-bold { color: white; font-weight: 700; }
+  .daily-examples { display: flex; flex-direction: column; gap: 10px; border-top: 1px solid rgba(255,255,255,0.08); padding-top: 16px; }
+  .daily-example {
+    font-family: 'Noto Sans JP', sans-serif;
+    font-size: 1rem; color: rgba(255,255,255,0.8); line-height: 1.5;
+  }
+  .daily-example .hl { color: #f5c518; font-weight: 700; }
+  .daily-example-en {
+    font-size: 0.8rem; color: rgba(255,255,255,0.4);
+    margin-top: 2px; font-style: italic;
+  }
+
+  /* ── shared controls ── */
+  .flashcard-controls { display: flex; gap: 20px; align-items: center; }
+  .btn-flash {
+    padding: 14px 32px; border-radius: 100px; border: none; cursor: pointer;
+    display: flex; align-items: center; gap: 10px;
+    font-size: 1rem; font-weight: 800; font-family: 'Outfit', sans-serif;
+    transition: all 0.2s; letter-spacing: 0.3px;
+  }
+  .btn-flash.prev { background: #fde8e8; color: #c02020; }
+  .btn-flash.prev:hover { background: #fbd0d0; transform: translateY(-2px); box-shadow: 0 6px 20px rgba(232,64,64,0.2); }
+  .btn-flash.next { background: var(--teal); color: white; }
+  .btn-flash.next:hover { background: var(--teal-dark); transform: translateY(-2px); box-shadow: 0 6px 20px rgba(14,143,163,0.35); }
+  .flashcard-counter { font-size: 0.9rem; font-weight: 700; color: var(--text-mid); padding: 0 8px; min-width: 52px; text-align: center; }
+
+  /* ARCHIVE */
   #page-archive { background: var(--teal); flex-direction: column; }
   .archive-body { flex: 1; padding: 40px 60px; }
   .archive-title { font-size: 3rem; font-weight: 900; color: white; margin-bottom: 40px; letter-spacing: -1px; }
@@ -483,100 +434,76 @@
     scroll-snap-align: start; backdrop-filter: blur(10px);
   }
   .archive-card:hover { background: rgba(255,255,255,0.2); transform: translateY(-4px); }
-  .archive-badge {
-    display: inline-block; padding: 6px 16px;
-    background: var(--orange); border-radius: 100px;
-    font-size: 0.78rem; font-weight: 800; color: white;
-    text-transform: uppercase; letter-spacing: 1px; margin-bottom: 20px;
-  }
+  .archive-badge { display: inline-block; padding: 6px 16px; background: var(--orange); border-radius: 100px; font-size: 0.78rem; font-weight: 800; color: white; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 20px; }
   .archive-badge.daily { background: var(--teal-light); }
   .archive-card-icon { font-size: 3.5rem; display: block; margin-bottom: 20px; text-align: center; }
-  .archive-card h3 {
-    text-align: center; font-size: 1.1rem; font-weight: 800;
-    color: white; text-decoration: underline; margin-bottom: 16px;
-    text-underline-offset: 4px;
-  }
+  .archive-card h3 { text-align: center; font-size: 1.1rem; font-weight: 800; color: white; text-decoration: underline; margin-bottom: 16px; text-underline-offset: 4px; }
+  
+  /* Standard meta (study flashcard) */
   .archive-meta { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
   .meta-item { font-size: 0.8rem; color: rgba(255,255,255,0.8); display: flex; align-items: center; gap: 6px; }
   .meta-icon { font-size: 0.9rem; }
+
+  /* Daily flashcard two-column meta */
+  .archive-meta-daily {
+    display: flex; gap: 12px;
+  }
+  .daily-meta-left, .daily-meta-right {
+    flex: 1; display: flex; flex-direction: column; gap: 6px;
+  }
+  .daily-meta-right {
+    border-left: 1px solid rgba(255,255,255,0.2);
+    padding-left: 12px;
+  }
+  .meta-row {
+    font-size: 0.8rem; color: rgba(255,255,255,0.85);
+    display: flex; align-items: center; gap: 5px;
+  }
+  .meta-row .meta-label { color: rgba(255,255,255,0.55); font-size: 0.72rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px; }
+  .meta-row .meta-val { font-weight: 700; color: white; }
+  .meta-row .meta-num-new { color: #6ee7f7; font-weight: 800; }
+  .meta-row .meta-num-learn { color: #fbbf24; font-weight: 800; }
+  .meta-row .meta-num-due { color: #f87171; font-weight: 800; }
+
   .archive-dots { display: flex; gap: 8px; justify-content: center; margin-top: 32px; }
   .dot { width: 10px; height: 10px; border-radius: 50%; background: rgba(255,255,255,0.3); cursor: pointer; transition: all 0.2s; }
   .dot.active { background: white; width: 24px; border-radius: 100px; }
 
-  /* ========= UPLOAD PAGE ========= */
+  /* UPLOAD */
   #page-upload { background: var(--bg-light); flex-direction: column; }
   #page-upload .navbar { background: rgba(255,255,255,0.96); }
   .upload-layout { display: flex; flex: 1; }
-  .upload-sidebar {
-    width: 200px; background: var(--teal);
-    padding: 20px;
-  }
+  .upload-sidebar { width: 200px; background: var(--teal); padding: 20px; }
   .sidebar-toggle { width: 36px; height: 36px; background: rgba(255,255,255,0.15); border-radius: 8px; display: flex; align-items: center; justify-content: center; cursor: pointer; margin-bottom: 24px; }
   .sidebar-label { font-size: 0.7rem; font-weight: 800; color: rgba(255,255,255,0.6); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 12px; }
   .chat-item { padding: 10px 12px; border-radius: 10px; color: rgba(255,255,255,0.85); font-size: 0.88rem; font-weight: 500; cursor: pointer; transition: all 0.15s; margin-bottom: 4px; }
   .chat-item:hover, .chat-item.active { background: rgba(255,255,255,0.15); color: white; }
   .upload-main { flex: 1; display: flex; align-items: center; justify-content: center; padding: 40px; background: #e8eef2; }
-  .ai-panel {
-    background: white; border-radius: 28px;
-    width: 100%; max-width: 720px;
-    overflow: hidden;
-    box-shadow: 0 20px 60px rgba(0,0,0,0.1);
-  }
+  .ai-panel { background: white; border-radius: 28px; width: 100%; max-width: 720px; overflow: hidden; box-shadow: 0 20px 60px rgba(0,0,0,0.1); }
   .ai-panel-header { padding: 20px 24px; border-bottom: 1px solid #f0f0f0; display: flex; align-items: center; justify-content: space-between; }
   .ai-title { font-size: 1rem; font-weight: 700; color: var(--text-dark); display: flex; align-items: center; gap: 8px; }
   .ai-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--teal); animation: pulse 2s infinite; }
   @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.4; } }
   .ai-input-row { padding: 20px 24px; border-bottom: 1px solid #f0f0f0; }
-  .ai-input {
-    width: 100%; padding: 14px 18px;
-    background: #f5f8fa; border: 1.5px solid #e0e8ec;
-    border-radius: 14px; font-size: 0.95rem; color: var(--text-dark);
-    font-family: 'Outfit', sans-serif; outline: none;
-    transition: border-color 0.2s;
-  }
+  .ai-input { width: 100%; padding: 14px 18px; background: #f5f8fa; border: 1.5px solid #e0e8ec; border-radius: 14px; font-size: 0.95rem; color: var(--text-dark); font-family: 'Outfit', sans-serif; outline: none; transition: border-color 0.2s; }
   .ai-input:focus { border-color: var(--teal); }
   .ai-actions { padding: 16px 24px; display: flex; gap: 10px; border-bottom: 1px solid #f0f0f0; }
-  .btn-ai-action {
-    padding: 10px 20px; border-radius: 100px;
-    border: 1.5px solid #d0d8e0; background: transparent;
-    font-size: 0.85rem; font-weight: 700; color: var(--text-mid);
-    cursor: pointer; transition: all 0.2s; font-family: 'Outfit', sans-serif;
-  }
+  .btn-ai-action { padding: 10px 20px; border-radius: 100px; border: 1.5px solid #d0d8e0; background: transparent; font-size: 0.85rem; font-weight: 700; color: var(--text-mid); cursor: pointer; transition: all 0.2s; font-family: 'Outfit', sans-serif; }
   .btn-ai-action:hover { border-color: var(--teal); color: var(--teal); background: var(--teal-pale); }
   .recent-searches { padding: 20px 24px; }
   .recent-label { font-size: 0.85rem; font-weight: 700; color: var(--text-mid); margin-bottom: 12px; }
-  .search-item {
-    display: flex; align-items: center; gap: 12px;
-    padding: 12px 16px; border-radius: 12px;
-    cursor: pointer; transition: background 0.15s;
-    color: var(--text-mid); font-size: 0.9rem; font-weight: 500;
-    justify-content: space-between;
-  }
+  .search-item { display: flex; align-items: center; gap: 12px; padding: 12px 16px; border-radius: 12px; cursor: pointer; transition: background 0.15s; color: var(--text-mid); font-size: 0.9rem; font-weight: 500; justify-content: space-between; }
   .search-item:hover { background: #f5f8fa; }
   .search-item-left { display: flex; align-items: center; gap: 12px; }
   .search-icon { font-size: 1rem; color: #a0a8b0; }
   .search-arrow { color: #c0c8d0; font-size: 0.9rem; }
 
-  /* ========= SVG LOGO ========= */
-  .logo-svg { display: block; }
-
-  /* ========= TOAST / FEEDBACK ========= */
-  .toast {
-    position: fixed; bottom: 120px; left: 50%; transform: translateX(-50%) translateY(20px);
-    background: var(--text-dark); color: white;
-    padding: 14px 28px; border-radius: 100px;
-    font-weight: 700; font-size: 0.95rem;
-    opacity: 0; transition: all 0.3s; z-index: 999;
-    pointer-events: none;
-  }
+  /* TOAST */
+  .toast { position: fixed; bottom: 120px; left: 50%; transform: translateX(-50%) translateY(20px); background: var(--text-dark); color: white; padding: 14px 28px; border-radius: 100px; font-weight: 700; font-size: 0.95rem; opacity: 0; transition: all 0.3s; z-index: 999; pointer-events: none; }
   .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
   .toast.correct-toast { background: #2ec4a9; }
   .toast.incorrect-toast { background: var(--red); }
 
-  /* ========= NAV SWITCHER ========= */
-  #page-login .navbar-hidden { display: none; }
-  
-  /* ========= RESPONSIVE ========= */
   @media (max-width: 768px) {
     .login-left { display: none; }
     .login-right { width: 100%; }
@@ -591,10 +518,9 @@
 </head>
 <body>
 
-<!-- TOAST -->
 <div class="toast" id="toast"></div>
 
-<!-- ============ PAGE: LOGIN ============ -->
+<!-- LOGIN -->
 <div class="page active" id="page-login">
   <div class="login-left">
     <div class="login-left-bg"></div>
@@ -641,7 +567,7 @@
   </div>
 </div>
 
-<!-- ============ PAGE: CHECKER (Level Selection) ============ -->
+<!-- CHECKER -->
 <div class="page" id="page-checker">
   <div class="checker-bg-shapes">
     <div class="shape shape-1"></div>
@@ -659,22 +585,21 @@
         </button>
         <div class="level-dropdown" id="levelDropdown">
           <div class="level-header">Quick Evaluation — JLPT Standard</div>
-          <div class="level-option selected" onclick="selectLevel('Beginner — N5')">
+          <div class="level-option selected" onclick="selectLevel('Beginner — N5', this)">
             <div class="level-badge">N5</div> Beginner — (N5)
           </div>
-          <div class="level-option" onclick="selectLevel('Elementary — N4')">
+          <div class="level-option" onclick="selectLevel('Elementary — N4', this)">
             <div class="level-badge">N4</div> Elementary — (N4)
           </div>
-          <div class="level-option" onclick="selectLevel('Intermediate — N3')">
+          <div class="level-option" onclick="selectLevel('Intermediate — N3', this)">
             <div class="level-badge">N3</div> Intermediate — (N3)
           </div>
-          <div class="level-option" onclick="selectLevel('Pre-Advanced — N2')">
+          <div class="level-option" onclick="selectLevel('Pre-Advanced — N2', this)">
             <div class="level-badge">N2</div> Pre-Advanced — (N2)
           </div>
-          <div class="level-option" onclick="selectLevel('Advanced — N1')">
+          <div class="level-option" onclick="selectLevel('Advanced — N1', this)">
             <div class="level-badge">N1</div> Advanced — (N1)
           </div>
-          <button class="btn-select" onclick="startApp()">Select & Start ✓</button>
         </div>
       </div>
       <button class="btn-checker outline" onclick="startApp()">
@@ -685,7 +610,7 @@
   </div>
 </div>
 
-<!-- ============ PAGE: HOME ============ -->
+<!-- HOME -->
 <div class="page" id="page-home">
   <nav class="navbar">
     <div class="nav-brand" onclick="showPage('page-home')">
@@ -717,23 +642,13 @@
         <h1>Ready to take<br>an exam? 🎌</h1>
         <p>Test your Japanese knowledge with our AI-powered quiz system and track your progress.</p>
         <button class="btn-continue" onclick="showPage('page-quiz')">
-          Continue
-          <div class="arrow">→</div>
+          Continue <div class="arrow">→</div>
         </button>
       </div>
       <div class="hero-stats">
-        <div class="hero-stat">
-          <div class="hero-stat-val">248</div>
-          <div class="hero-stat-label">Cards Learned</div>
-        </div>
-        <div class="hero-stat">
-          <div class="hero-stat-val">N5</div>
-          <div class="hero-stat-label">Current Level</div>
-        </div>
-        <div class="hero-stat">
-          <div class="hero-stat-val">77%</div>
-          <div class="hero-stat-label">Accuracy</div>
-        </div>
+        <div class="hero-stat"><div class="hero-stat-val">248</div><div class="hero-stat-label">Cards Learned</div></div>
+        <div class="hero-stat"><div class="hero-stat-val">N5</div><div class="hero-stat-label">Current Level</div></div>
+        <div class="hero-stat"><div class="hero-stat-val">77%</div><div class="hero-stat-label">Accuracy</div></div>
       </div>
     </div>
   </div>
@@ -746,7 +661,7 @@
         <p>Test your knowledge with AI-generated questions</p>
         <div class="action-card-arrow">→</div>
       </div>
-      <div class="action-card flashcard" onclick="showPage('page-flashcard')">
+      <div class="action-card flashcard" onclick="showPage('page-flashcard'); setTimeout(()=>setFcMode('study'),50)">
         <div class="action-card-icon">🃏</div>
         <h3>Flashcards</h3>
         <p>Study vocabulary with interactive flip cards</p>
@@ -754,7 +669,7 @@
       </div>
       <div class="action-card upload" onclick="showPage('page-upload')">
         <div class="action-card-icon">📤</div>
-        <h3>Upload & Generate</h3>
+        <h3>Upload &amp; Generate</h3>
         <p>Create quizzes from your own study materials</p>
         <div class="action-card-arrow">→</div>
       </div>
@@ -762,7 +677,7 @@
   </div>
 </div>
 
-<!-- ============ PAGE: QUIZ ============ -->
+<!-- QUIZ -->
 <div class="page" id="page-quiz">
   <nav class="navbar">
     <div class="nav-brand" onclick="showPage('page-home')">
@@ -795,22 +710,16 @@
     </div>
   </div>
   <div class="quiz-footer">
-    <button class="btn-nav back" onclick="quizBack()">
-      <div class="nav-arrow">←</div> Back
-    </button>
+    <button class="btn-nav back" onclick="quizBack()"><div class="nav-arrow">←</div> Back</button>
     <div class="quiz-progress">
       <div class="quiz-progress-text" id="progress-text">11 / 25</div>
-      <div class="progress-bar-track">
-        <div class="progress-bar-fill" id="progress-bar" style="width:44%"></div>
-      </div>
+      <div class="progress-bar-track"><div class="progress-bar-fill" id="progress-bar" style="width:44%"></div></div>
     </div>
-    <button class="btn-nav next" onclick="quizNext()">
-      Next <div class="nav-arrow">→</div>
-    </button>
+    <button class="btn-nav next" onclick="quizNext()">Next <div class="nav-arrow">→</div></button>
   </div>
 </div>
 
-<!-- ============ PAGE: RATING ============ -->
+<!-- RATING -->
 <div class="page" id="page-rating">
   <nav class="navbar">
     <div class="nav-brand" onclick="showPage('page-home')">
@@ -841,7 +750,7 @@
       <div class="rating-suggestions">
         <h3>Suggestion:</h3>
         <div class="suggestion-item"><div class="suggestion-dot"></div> You often answer pronunciation questions correctly</div>
-        <div class="suggestion-item"><div class="suggestion-dot"></div> Weak point: kanji reading & vocabulary recall</div>
+        <div class="suggestion-item"><div class="suggestion-dot"></div> Weak point: kanji reading &amp; vocabulary recall</div>
       </div>
       <div class="rating-keep">Keep it up! 🎉</div>
     </div>
@@ -852,8 +761,7 @@
         <div class="donut-chart">
           <svg class="donut-svg" width="160" height="160" viewBox="0 0 160 160">
             <circle class="donut-track" cx="80" cy="80" r="62"/>
-            <circle class="donut-fill incorrect" cx="80" cy="80" r="62" id="donut-incorrect"
-              stroke-dasharray="0 390" stroke-dashoffset="0"/>
+            <circle class="donut-fill incorrect" cx="80" cy="80" r="62" id="donut-incorrect" stroke-dasharray="0 390" stroke-dashoffset="0"/>
           </svg>
           <div class="donut-label">23%</div>
         </div>
@@ -863,8 +771,7 @@
         <div class="donut-chart">
           <svg class="donut-svg" width="160" height="160" viewBox="0 0 160 160">
             <circle class="donut-track" cx="80" cy="80" r="62"/>
-            <circle class="donut-fill correct" cx="80" cy="80" r="62" id="donut-correct"
-              stroke-dasharray="0 390" stroke-dashoffset="0"/>
+            <circle class="donut-fill correct" cx="80" cy="80" r="62" id="donut-correct" stroke-dasharray="0 390" stroke-dashoffset="0"/>
           </svg>
           <div class="donut-label">77%</div>
         </div>
@@ -874,8 +781,7 @@
         <div class="donut-chart">
           <svg class="donut-svg" width="160" height="160" viewBox="0 0 160 160">
             <circle class="donut-track" cx="80" cy="80" r="62"/>
-            <circle class="donut-fill progress" cx="80" cy="80" r="62" id="donut-progress"
-              stroke-dasharray="0 390" stroke-dashoffset="0"/>
+            <circle class="donut-fill progress" cx="80" cy="80" r="62" id="donut-progress" stroke-dasharray="0 390" stroke-dashoffset="0"/>
           </svg>
           <div class="donut-label">13%</div>
         </div>
@@ -883,20 +789,14 @@
       </div>
     </div>
     <div class="rating-actions">
-      <button class="btn-action" onclick="showPage('page-home')">
-        <span class="action-icon">🏠</span> Home
-      </button>
-      <button class="btn-action" onclick="showPage('page-quiz')">
-        <span class="action-icon">❓</span> Retake Quiz
-      </button>
-      <button class="btn-action" onclick="showPage('page-flashcard')">
-        <span class="action-icon">🃏</span> Flashcards
-      </button>
+      <button class="btn-action" onclick="showPage('page-home')"><span class="action-icon">🏠</span> Home</button>
+      <button class="btn-action" onclick="showPage('page-quiz')"><span class="action-icon">❓</span> Retake Quiz</button>
+      <button class="btn-action" onclick="showPage('page-flashcard'); setTimeout(()=>setFcMode('study'),50)"><span class="action-icon">🃏</span> Flashcards</button>
     </div>
   </div>
 </div>
 
-<!-- ============ PAGE: FLASHCARD ============ -->
+<!-- FLASHCARD -->
 <div class="page" id="page-flashcard">
   <nav class="navbar">
     <div class="nav-brand" onclick="showPage('page-home')">
@@ -920,28 +820,66 @@
     </div>
   </nav>
   <div class="flashcard-body">
-    <p style="color:var(--text-mid);font-size:0.9rem;margin-bottom:20px;font-weight:600;">Click the card to flip it!</p>
-    <div class="flashcard-scene" onclick="flipCard()">
-      <div class="flashcard-inner" id="flashcard-inner">
-        <div class="flashcard-face flashcard-front">
-          <div class="flashcard-char" id="fc-char">あ</div>
-          <div class="flashcard-hint">Tap to reveal pronunciation</div>
-        </div>
-        <div class="flashcard-face flashcard-back">
-          <div class="flashcard-romaji" id="fc-romaji">a</div>
-          <div class="flashcard-meaning" id="fc-meaning">Hiragana "a" sound</div>
+
+    <!-- hint text -->
+    <p style="color:var(--text-mid);font-size:0.9rem;margin-bottom:20px;font-weight:600;" id="fc-hint-text">Click the card to flip it!</p>
+
+    <!-- ═══ STUDY MODE ═══ -->
+    <div id="fc-study-wrap">
+      <div class="flashcard-scene" onclick="flipCard()">
+        <div class="flashcard-inner" id="flashcard-inner">
+          <div class="flashcard-face flashcard-front">
+            <div class="flashcard-char" id="fc-char">あ</div>
+            <div class="flashcard-hint">Tap to reveal pronunciation</div>
+          </div>
+          <div class="flashcard-face flashcard-back">
+            <div class="flashcard-romaji" id="fc-romaji">a</div>
+            <div class="flashcard-meaning" id="fc-meaning">Hiragana "a" sound</div>
+          </div>
         </div>
       </div>
     </div>
+
+    <!-- ═══ DAILY ANIME MODE ═══ -->
+    <div id="fc-daily-wrap" style="display:none; width:min(680px,94vw);">
+      <div class="daily-scene" onclick="flipDailyCard()">
+        <div class="daily-scene-inner" id="daily-inner">
+
+          <!-- FRONT: sentence with highlighted word -->
+          <div class="daily-face daily-front" id="daily-front-face">
+            <div class="daily-front-sentence" id="daily-sentence">Loading...</div>
+            <div class="daily-front-tap">Tap to reveal meaning</div>
+          </div>
+
+          <!-- BACK: full vocab entry -->
+          <div class="daily-face daily-back daily-back-face" id="daily-back-face">
+            <div class="daily-back-header">
+              <div class="daily-kanji-block">
+                <div class="daily-furigana" id="daily-furigana">かんそう</div>
+                <div class="daily-kanji" id="daily-kanji">乾燥</div>
+                <div class="daily-katakana" id="daily-katakana">カンソー</div>
+              </div>
+            </div>
+            <div class="daily-back-body">
+              <div class="daily-definitions" id="daily-defs"></div>
+              <div class="daily-examples" id="daily-examples"></div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- controls (shared) -->
     <div class="flashcard-controls">
-      <button class="btn-flash prev" onclick="prevCard()">←</button>
+      <button class="btn-flash prev" onclick="failCard()">✕ Fail</button>
       <span class="flashcard-counter" id="fc-counter">1 / 10</span>
-      <button class="btn-flash next" onclick="nextCard()">→</button>
+      <button class="btn-flash next" onclick="passCard()">Pass ✓</button>
     </div>
   </div>
 </div>
 
-<!-- ============ PAGE: ARCHIVE ============ -->
+<!-- ARCHIVE -->
 <div class="page" id="page-archive">
   <nav class="navbar" style="background:rgba(255,255,255,0.95);">
     <div class="nav-brand" onclick="showPage('page-home')">
@@ -967,7 +905,9 @@
   <div class="archive-body">
     <div class="archive-title">ARCHIVE</div>
     <div class="archive-grid" id="archive-grid">
-      <div class="archive-card">
+
+      <!-- STUDY FLASHCARD → goes to flashcard page -->
+      <div class="archive-card" onclick="showPage('page-flashcard'); setTimeout(()=>setFcMode('study'),50)">
         <div class="archive-badge">Study Flashcard</div>
         <span class="archive-card-icon">🗂️</span>
         <h3>Hiragana Basics</h3>
@@ -978,303 +918,13 @@
           <div class="meta-item"><span class="meta-icon">📅</span> Jan 12</div>
         </div>
       </div>
-      <div class="archive-card">
+
+      <!-- DAILY FLASHCARD → new two-column meta layout -->
+      <div class="archive-card" onclick="showPage('page-flashcard'); setTimeout(()=>setFcMode('daily'),50)">
         <div class="archive-badge daily">Daily Flashcard</div>
         <span class="archive-card-icon">🗂️</span>
         <h3>Katakana Set</h3>
-        <div class="archive-meta">
-          <div class="meta-item"><span class="meta-icon">📄</span> Source: Daily</div>
-          <div class="meta-item"><span class="meta-icon">📊</span> 32 words</div>
-          <div class="meta-item"><span class="meta-icon">⭐</span> N5</div>
-          <div class="meta-item"><span class="meta-icon">📅</span> Jan 18</div>
-        </div>
-      </div>
-      <div class="archive-card">
-        <div class="archive-badge">Study Flashcard</div>
-        <span class="archive-card-icon">🗂️</span>
-        <h3>Vocab N5 Set 1</h3>
-        <div class="archive-meta">
-          <div class="meta-item"><span class="meta-icon">📄</span> Source: Textbook</div>
-          <div class="meta-item"><span class="meta-icon">📊</span> 60 words</div>
-          <div class="meta-item"><span class="meta-icon">⭐</span> N5</div>
-          <div class="meta-item"><span class="meta-icon">📅</span> Jan 25</div>
-        </div>
-      </div>
-      <div class="archive-card">
-        <div class="archive-badge daily">Daily Flashcard</div>
-        <span class="archive-card-icon">🗂️</span>
-        <h3>Greetings Pack</h3>
-        <div class="archive-meta">
-          <div class="meta-item"><span class="meta-icon">📄</span> Source: Daily</div>
-          <div class="meta-item"><span class="meta-icon">📊</span> 20 words</div>
-          <div class="meta-item"><span class="meta-icon">⭐</span> Beginner</div>
-          <div class="meta-item"><span class="meta-icon">📅</span> Feb 1</div>
-        </div>
-      </div>
-      <div class="archive-card">
-        <div class="archive-badge">Study Flashcard</div>
-        <span class="archive-card-icon">🗂️</span>
-        <h3>Numbers & Time</h3>
-        <div class="archive-meta">
-          <div class="meta-item"><span class="meta-icon">📄</span> Source: Workbook</div>
-          <div class="meta-item"><span class="meta-icon">📊</span> 38 words</div>
-          <div class="meta-item"><span class="meta-icon">⭐</span> N5</div>
-          <div class="meta-item"><span class="meta-icon">📅</span> Feb 10</div>
-        </div>
-      </div>
-    </div>
-    <div class="archive-dots">
-      <div class="dot active"></div>
-      <div class="dot"></div>
-      <div class="dot"></div>
-      <div class="dot"></div>
-      <div class="dot"></div>
-    </div>
-  </div>
-</div>
-
-<!-- ============ PAGE: UPLOAD ============ -->
-<div class="page" id="page-upload">
-  <nav class="navbar">
-    <div class="nav-brand" onclick="showPage('page-home')">
-      <svg class="nav-logo" viewBox="0 0 36 36" fill="none">
-        <rect x="1" y="1" width="15" height="15" rx="4" fill="#0e8fa3"/>
-        <rect x="20" y="1" width="15" height="15" rx="4" fill="#e060f0"/>
-        <rect x="1" y="20" width="15" height="15" rx="4" fill="#e060f0"/>
-        <rect x="20" y="20" width="15" height="15" rx="4" fill="#0e8fa3" opacity="0.5"/>
-      </svg>
-      <span class="nav-brand-name">Nihon<span>Go</span></span>
-    </div>
-    <div class="nav-links">
-      <a class="nav-link" onclick="showPage('page-home')">Home</a>
-      <a class="nav-link active">Upload</a>
-      <a class="nav-link" onclick="showPage('page-quiz')">Exam</a>
-      <a class="nav-link" onclick="showPage('page-archive')">Archive</a>
-    </div>
-    <div class="nav-profile">
-      <div class="nav-avatar">Y</div>
-      <span class="nav-name">Profile</span>
-    </div>
-  </nav>
-  <div class="upload-layout">
-    <div class="upload-sidebar">
-      <div class="sidebar-toggle">☰</div>
-      <div class="sidebar-label">Chat History</div>
-      <div class="chat-item active">Chat #1</div>
-      <div class="chat-item">Chat #2</div>
-      <div class="chat-item">Chat #3</div>
-    </div>
-    <div class="upload-main">
-      <div class="ai-panel">
-        <div class="ai-panel-header">
-          <div class="ai-title"><div class="ai-dot"></div> Ask AI</div>
-          <div style="color:#a0a8b0;cursor:pointer;font-size:1.2rem;">⋯</div>
-        </div>
-        <div class="ai-input-row">
-          <input class="ai-input" placeholder="Ask me anything about Japanese...">
-        </div>
-        <div class="ai-actions">
-          <button class="btn-ai-action" onclick="showToastMsg('Generating quiz...')">🧠 Generate Quiz</button>
-          <button class="btn-ai-action" onclick="showToastMsg('Generating flashcard...')">🃏 Generate Flashcard</button>
-          <button class="btn-ai-action" onclick="showToastMsg('Upload file coming soon!')">📤 Upload File</button>
-        </div>
-        <div class="recent-searches">
-          <div class="recent-label">Recent Searches</div>
-          <div class="search-item">
-            <div class="search-item-left"><span class="search-icon">🔍</span> How to write hiragana あ?</div>
-            <span class="search-arrow">›</span>
-          </div>
-          <div class="search-item">
-            <div class="search-item-left"><span class="search-icon">🔍</span> N5 grammar patterns list</div>
-            <span class="search-arrow">›</span>
-          </div>
-          <div class="search-item">
-            <div class="search-item-left"><span class="search-icon">🔍</span> Difference between は and が</div>
-            <span class="search-arrow">›</span>
-          </div>
-          <div class="search-item">
-            <div class="search-item-left"><span class="search-icon">🔍</span> Common Japanese greetings</div>
-            <span class="search-arrow">›</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</div>
-
-<script>
-  // ========= QUIZ DATA =========
-  const quizData = [
-    { char: 'あ', question: 'How to pronounce this letter?', options: ['a','u','i','e','o'], answer: 0 },
-    { char: 'い', question: 'How to pronounce this letter?', options: ['u','i','e','a','o'], answer: 1 },
-    { char: 'う', question: 'How to pronounce this letter?', options: ['a','e','u','i','o'], answer: 2 },
-    { char: 'え', question: 'How to pronounce this letter?', options: ['a','o','i','e','u'], answer: 3 },
-    { char: 'お', question: 'How to pronounce this letter?', options: ['a','i','u','e','o'], answer: 4 },
-    { char: 'か', question: 'How to pronounce this letter?', options: ['ki','ka','ku','ko','ke'], answer: 1 },
-    { char: 'き', question: 'How to pronounce this letter?', options: ['ka','ke','ki','ku','ko'], answer: 2 },
-    { char: 'く', question: 'How to pronounce this letter?', options: ['ke','ki','ko','ku','ka'], answer: 3 },
-    { char: 'さ', question: 'How to pronounce this letter?', options: ['si','su','sa','se','so'], answer: 2 },
-    { char: 'に', question: 'How to pronounce this letter?', options: ['na','ne','ni','nu','no'], answer: 2 },
-    { char: '日', question: 'What does this kanji mean?', options: ['Moon','Day/Sun','Water','Fire'], answer: 1 },
-    { char: '水', question: 'What does this kanji mean?', options: ['Fire','Earth','Water','Wood'], answer: 2 },
-    { char: '山', question: 'What does this kanji mean?', options: ['River','Sea','Mountain','Forest'], answer: 2 },
-    { char: '猫', question: 'What does this kanji mean?', options: ['Dog','Fish','Cat','Bird'], answer: 2 },
-    { char: '食', question: 'What does this kanji mean?', options: ['Drink','Sleep','Eat/Food','Walk'], answer: 2 },
-    { char: 'ア', question: 'How to pronounce this katakana?', options: ['i','u','a','e'], answer: 2 },
-    { char: 'カ', question: 'How to pronounce this katakana?', options: ['ki','ka','ku','ke'], answer: 1 },
-    { char: 'サ', question: 'How to pronounce this katakana?', options: ['si','sa','su','se'], answer: 1 },
-    { char: 'テ', question: 'How to pronounce this katakana?', options: ['ta','te','ti','to'], answer: 1 },
-    { char: 'ノ', question: 'How to pronounce this katakana?', options: ['na','ne','ni','no'], answer: 3 },
-    { char: 'ありがとう', question: 'What does this phrase mean?', options: ['Good morning','Thank you','Goodbye','Hello'], answer: 1 },
-    { char: 'こんにちは', question: 'What does this phrase mean?', options: ['Goodbye','Good night','Hello','Excuse me'], answer: 2 },
-    { char: 'すみません', question: 'What does this phrase mean?', options: ['Thank you','Excuse me / Sorry','You\'re welcome','Please'], answer: 1 },
-    { char: 'おはよう', question: 'What does this phrase mean?', options: ['Good evening','Goodnight','Goodbye','Good morning'], answer: 3 },
-    { char: 'なまえ', question: 'What does "名前" (なまえ) mean?', options: ['Age','Occupation','Name','Address'], answer: 2 },
-  ];
-
-  let currentQ = 10;
-  let selectedOption = -1;
-  let answered = false;
-
-  function renderQuiz() {
-    const q = quizData[currentQ];
-    document.getElementById('quiz-char').textContent = q.char;
-    document.getElementById('quiz-question').textContent = q.question;
-    const opts = document.getElementById('quiz-options');
-    opts.innerHTML = '';
-    const letters = ['A','B','C','D','E'];
-    q.options.forEach((opt, i) => {
-      const div = document.createElement('div');
-      div.className = 'quiz-option default';
-      div.innerHTML = `<div class="option-letter">${letters[i]}</div> ${opt}`;
-      div.onclick = () => selectOption(i);
-      opts.appendChild(div);
-    });
-    const pct = Math.round(((currentQ + 1) / quizData.length) * 100);
-    document.getElementById('progress-text').textContent = `${currentQ + 1} / ${quizData.length}`;
-    document.getElementById('progress-bar').style.width = pct + '%';
-    selectedOption = -1; answered = false;
-  }
-
-  function selectOption(idx) {
-    if (answered) return;
-    answered = true;
-    selectedOption = idx;
-    const q = quizData[currentQ];
-    const opts = document.querySelectorAll('.quiz-option');
-    opts.forEach((opt, i) => {
-      if (i === q.answer) opt.classList.add('correct');
-      else if (i === idx && idx !== q.answer) opt.classList.add('incorrect');
-    });
-    if (idx === q.answer) showToastMsg('✓ Correct!', 'correct-toast');
-    else showToastMsg('✗ Incorrect', 'incorrect-toast');
-  }
-
-  function quizNext() {
-    if (currentQ < quizData.length - 1) { currentQ++; renderQuiz(); }
-    else { showPage('page-rating'); animateDonut(); }
-  }
-  function quizBack() {
-    if (currentQ > 0) { currentQ--; renderQuiz(); }
-  }
-
-  // ========= FLASHCARD DATA =========
-  const flashcards = [
-    { char: 'あ', romaji: 'a', meaning: 'Hiragana — vowel "a"' },
-    { char: 'い', romaji: 'i', meaning: 'Hiragana — vowel "i"' },
-    { char: 'う', romaji: 'u', meaning: 'Hiragana — vowel "u"' },
-    { char: 'え', romaji: 'e', meaning: 'Hiragana — vowel "e"' },
-    { char: 'お', romaji: 'o', meaning: 'Hiragana — vowel "o"' },
-    { char: '猫', romaji: 'neko', meaning: 'Cat' },
-    { char: '犬', romaji: 'inu', meaning: 'Dog' },
-    { char: '水', romaji: 'mizu', meaning: 'Water' },
-    { char: '山', romaji: 'yama', meaning: 'Mountain' },
-    { char: '空', romaji: 'sora', meaning: 'Sky' },
-  ];
-  let fcIdx = 0;
-  let fcFlipped = false;
-
-  function renderFlashcard() {
-    const fc = flashcards[fcIdx];
-    document.getElementById('fc-char').textContent = fc.char;
-    document.getElementById('fc-romaji').textContent = fc.romaji;
-    document.getElementById('fc-meaning').textContent = fc.meaning;
-    document.getElementById('fc-counter').textContent = `${fcIdx + 1} / ${flashcards.length}`;
-    if (fcFlipped) { document.getElementById('flashcard-inner').classList.remove('flipped'); fcFlipped = false; }
-  }
-  function flipCard() {
-    fcFlipped = !fcFlipped;
-    document.getElementById('flashcard-inner').classList.toggle('flipped', fcFlipped);
-  }
-  function nextCard() { if (fcIdx < flashcards.length - 1) { fcIdx++; renderFlashcard(); } }
-  function prevCard() { if (fcIdx > 0) { fcIdx--; renderFlashcard(); } }
-
-  // ========= LEVEL SELECTION =========
-  let chosenLevel = 'Beginner — N5';
-  function toggleLevelDropdown() {
-    document.getElementById('levelDropdown').classList.toggle('open');
-  }
-  function selectLevel(level) {
-    chosenLevel = level;
-    document.getElementById('chosen-level').textContent = 'Yes — ' + level.split('—')[0].trim();
-    document.querySelectorAll('.level-option').forEach(o => o.classList.remove('selected'));
-    event.currentTarget.classList.add('selected');
-  }
-  function startApp() { showPage('page-home'); document.getElementById('levelDropdown').classList.remove('open'); }
-
-  // ========= LOGIN =========
-  function handleLogin(e) {
-    e.preventDefault();
-    const user = document.getElementById('login-user').value;
-    if (user.trim() === '') { showToastMsg('Please enter your username'); return; }
-    showPage('page-checker');
-  }
-
-  // ========= PAGE NAVIGATION =========
-  function showPage(id) {
-    document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
-    document.getElementById(id).classList.add('active');
-    window.scrollTo(0, 0);
-    if (id === 'page-quiz') renderQuiz();
-    if (id === 'page-flashcard') renderFlashcard();
-    if (id === 'page-rating') setTimeout(animateDonut, 300);
-  }
-
-  // ========= DONUT ANIMATION =========
-  function animateDonut() {
-    const circ = 2 * Math.PI * 62;
-    animFill('donut-incorrect', 0.23, circ);
-    animFill('donut-correct', 0.77, circ);
-    animFill('donut-progress', 0.13, circ);
-  }
-  function animFill(id, pct, circ) {
-    const el = document.getElementById(id);
-    if (!el) return;
-    const fill = circ * pct;
-    el.style.strokeDasharray = `0 ${circ}`;
-    setTimeout(() => { el.style.transition = 'stroke-dasharray 1.2s ease'; el.style.strokeDasharray = `${fill} ${circ}`; }, 100);
-  }
-
-  // ========= TOAST =========
-  let toastTimeout;
-  function showToastMsg(msg, cls = '') {
-    const t = document.getElementById('toast');
-    t.textContent = msg;
-    t.className = 'toast show ' + cls;
-    clearTimeout(toastTimeout);
-    toastTimeout = setTimeout(() => { t.className = 'toast'; }, 2000);
-  }
-
-  // ========= INIT =========
-  renderQuiz();
-  renderFlashcard();
-
-  // Close dropdown on outside click
-  document.addEventListener('click', (e) => {
-    if (!e.target.closest('[onclick="toggleLevelDropdown()"]') && !e.target.closest('#levelDropdown')) {
-      document.getElementById('levelDropdown')?.classList.remove('open');
-    }
-  });
-</script>
-</body>
-</html>
+        <div class="archive-meta-daily">
+          <div class="daily-meta-left">
+            <div class="meta-row"><span class="meta-icon">📄</span> <span class="meta-label">Source</span>&nbsp;<span class="meta-val">Anime</span></div>
+            <div class="meta-ro... (27 KB left)
